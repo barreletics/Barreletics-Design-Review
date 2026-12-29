@@ -827,6 +827,20 @@ Source: Barreletics_Research_Bible.md
 "Makes me feel so much more secure during my pilates practice — socks tended to slip to the side. These are my second pair to put in rotation."
 Source: Barreletics_Research_Bible.md
 
+### Dec 2026 PDP review cards (added Dec 29 2026)
+
+**Betty C.** ★★★★★ (Closed Sole)
+"I have used these for a couple of years and they are AMAZING. I take Barre classes 4-5 times per week and I feel naked and unstable without them. I have recommended them to numerous folks at the gym. I HIGHLY recommend these!"
+Source: Judge.me review 1481554847, Dec 28 2026
+
+**Ria D.** ★★★★★ (Closed Sole)
+"If you think these are expensive, try buying a bunch of $20 grip socks that are uselessly non-grippy after a few washes. I had to replace mine after 2 years of almost daily use as one of the straps broke. While I was waiting for my replacement, I went back to using the socks and I’ve never felt more unsafe on a Lagree machine. I have turned friends onto these and they’re a great gift for the reformer or Lagree people in your life. One of my reformer Pilates instructors said I’ve influenced enough people to get commission. So easy to just wash with soap at a sink and they dry easily in the mesh bag."
+Source: Judge.me review 1457100796, Dec 11 2026
+
+**Alison Shadzi of Movelle Pilates** ★★★★★ (Open Sole)
+"Love these performance skins! I referred so many of my clients to purchase these as well. They feel so much safer working on the reformer because of the strong grip."
+Source: Judge.me review 1466026270, Dec 16 2026
+
 ---
 
 ## STUDIO TERMINOLOGY REFERENCE
